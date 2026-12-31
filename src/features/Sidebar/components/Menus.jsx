@@ -15,8 +15,8 @@ const Menus = ({ menus }) => {
                 className={({ isActive }) =>
                   clsx(
                     isActive
-                      ? "relative before:absolute before:w-1 before:h-full before: rounded-l-full before:primary-bg before:-right-6 *:[svg]:text-teal-600! before:border-none bg-zinc-100/60"
-                      : "border-transparent!"
+                      ? "relative before:absolute before:w-1 before:h-full before:rounded-l-full before:primary-bg before:-right-6 *:[svg]:text-teal-600! before:border-none bg-zinc-100/60"
+                      : "border-transparent!",
                   )
                 }
               >
