@@ -6,17 +6,13 @@ import Tickets from "./pages/Tickets/page";
 import TicketDetails from "./pages/TicketDetails/page";
 import Comments from "./pages/Comments/page";
 import clsx from "clsx";
+import DashboardLayout from "./components/layouts/DashboardLayout";
 
   let isOpen = true
 const router = createBrowserRouter([
   {
     path: "/",
-    element: (
-      <div className={clsx("text-center", "p-4", isOpen ? "bg-indigo-300" : "bg-sky-300")}>
-        Application Layout
-        <Outlet />
-      </div>
-    ),
+    element: <DashboardLayout/>,
     children: [
       {
         index: true,
